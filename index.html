@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-cont">
+        <div class="side-bar">
+            <h1>To Do List</h1>
+            <button class="side-bar-btn">Health</button>
+            <button class="side-bar-btn">Family</button>
+            <button class="side-bar-btn" style="border-bottom: solid 2px white;">Work</button>
+
+        </div>
+        <div class="main-body">
+            <div class="progress-bar-section">
+                <div class="progress-bar">
+                    <div class="progressBar">
+                        <p>0%</p>
+                    </div>
+                </div>
+            </div>
+            <div class="task-section">
+                <div class="task-section-1">
+                    <h2>Tasks:-</h2>
+                    <button>add task</button>
+                </div>
+                <div class="task-section-2">
+                    <ul id="ul"> 
+                    </ul>
+                </div>
+                <div class="add-task-container">
+                    <div class="close-btn-div"><p>X</p></div>
+                    <div class="input-and-btn-div">
+                        <input type="text" placeholder="Enter a Task here" id="task-input">
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

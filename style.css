@@ -1,0 +1,337 @@
+body, html{
+    height: 100vh;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background-color: #D9D9D9;
+}
+.main-cont{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    overflow: hidden;
+}
+.side-bar{
+    height: 100%;
+    width: 25%;
+    background-color: #0080FF;
+    display: flex;
+    flex-direction: column;
+}
+.side-bar-btn{
+    height: 15%;
+    border: none;
+    border-top: solid 2px white;
+    background-color: #0080FF;
+    font-size: large;
+    color: white;
+    cursor: pointer;
+}
+.side-bar-btn:hover{
+    background-color: #004993;
+
+}
+.side-bar h1{
+    color: white;
+    text-align: center;
+    height: 70px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.main-body{
+    height: 100%;
+    width: 75%;
+    background-color: rgb(255, 246, 233);
+    display: flex;
+    flex-direction: column;
+}
+.progress-bar-section{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.progress-bar{
+    width: 70%;
+    height: 35%;
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid black;
+    box-shadow: 1px 1px 5px black;
+}
+.progress-bar p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-right: 10px;
+    padding: 0px;
+}
+.progressBar{
+    height: 100%;
+    width: 0%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    background-color: #26FF00;
+}
+
+.task-section{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.task-section-1{
+    width: 90%;
+    height: 12%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.task-section-1 button{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #0080FF;
+    height: 85%;
+    width: 12%;
+    color: white;
+    font-size: larger;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.1s ease;
+}
+.task-section-1 button:hover{
+    background-color: #004993;
+}
+
+
+.task-section-2{
+    height: 78%;
+    width: 90%;
+    /* background-color: aqua; */
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    overflow: scroll;
+    overflow-x: hidden;
+    scrollbar-width: none;
+}
+.task-section-2 ul{
+    width: 100%;    
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+
+}
+.task-section-2 li{
+    font-size: larger;
+    border-bottom: 1px solid black;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 7px 0px 7px 0px;
+}
+
+.task-section-2 li p{
+    margin: 0px;
+    width: 70%;
+    overflow: scroll;
+    /* overflow-y: hidden; */
+    scrollbar-width: none;
+    overflow-wrap: break-word ;
+}
+.finish-btn{
+    background-color: #26FF00;
+    width: 20%;
+    border: none;
+    border-radius: 18px;
+    font-size: medium;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    transition: 0.1s ease;
+}
+.finish-btn:hover{
+    background-color: #1dc500;
+
+}
+#finish-btn-id{
+    background-color: gray;
+    color: white;
+    width: 25%;
+}
+
+
+.edit-btn{
+    background-color: #0080FF;
+    color: white;
+    width: 20%;
+    border: none;
+    border-radius: 18px;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    cursor: pointer;
+    transition: 0.1s ease;
+}
+.edit-btn:hover{
+    background-color: #0061c2;
+    
+}
+.delete-btn{
+    background-color: #FF0000;
+    color: white;
+    width: 20%;
+    border: none;
+    border-radius: 18px;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    cursor: pointer;
+    transition: 0.1s ease;
+}
+.delete-btn:hover{
+    background-color: #d10000;
+    
+}
+.buttons-div{
+    width: 30%;
+    display: flex;
+    justify-content: end;
+    height: 30px;
+    gap: 10px;
+}
+
+
+            /* ADD TASKS SECTION */
+
+.add-task-container{
+ background-color: #0059B1;
+    color: white;
+    border: none;
+
+    position: absolute;
+    background-color: #0080FF;
+    width: 40%;
+    height: 35%;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    bottom: 30%;
+    overflow: hidden;
+    display: none;
+}
+.close-btn-div{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: end;
+
+
+}
+.close-btn-div p{
+    margin: 0px;
+    width: 0px;
+    height: 0%;
+    padding: 10px 26px 0px 0px;
+    cursor: pointer;
+    color: white;
+    transition: 0.1s ease;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.close-btn-div p:hover{
+    color: red;
+
+}
+
+.input-and-btn-div{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.input-and-btn-div button{
+    width: 25%;
+    height: 20%;
+    background-color: #0059B1;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.1 ease;
+    
+}
+.input-and-btn-div button:hover{
+    background-color: #003d79;
+    
+}
+.add-task-container input{
+    width: 70%;
+    height: 25%;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    font-size: large;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.txt-task{
+    text-decoration: line-through;
+}
+
+
+@media (max-width: 600px) {
+    .side-bar{
+        display: none;
+    }
+    .main-body{
+        width: 100%;
+    }
+    .task-section-1 button{
+        width: 25%;
+    }
+    .add-task-container{
+        width: 70%;
+    }
+    .task-section-2{
+        width: 90%;
+    }
+    #ul{
+        padding: 0;
+
+    }
+    .buttons-div{
+        width: 60%;
+        display: flex;
+        align-items: center;
+        justify-content: end;
+    }
+    .finish-btn{
+        width: 25%;
+        height: 80%;
+        font-size: small;
+    }
+    .edit-btn{
+        width: 20%;
+        height: 80%;
+        font-size: small;
+    }
+    .delete-btn{
+        width: 28%;
+        height: 80%;
+        font-size: small;
+    }
+    #finish-btn-id{
+        width: 35%;
+    }
+    .task-section-2 li{
+        font-size: 15px;
+    }
+
+}
